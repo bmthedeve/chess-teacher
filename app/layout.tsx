@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Knightly — Your Chess Mentor',
-  description: 'A personal chess coach that explains every move and lets you explore better lines.',
+  title: 'ChessLab — Local Stockfish Analysis',
+  description: 'Play complete chess games, import Chess.com PGNs, and review every position with Stockfish.',
 };
 
 export default function RootLayout({
